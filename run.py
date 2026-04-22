@@ -1,5 +1,5 @@
-from environment import WrappedTrafficSim
-from environment import OpenTrafficSim
+from simulation import WrappedTrafficSim
+from simulation import OpenTrafficSim
 
 if __name__ == "__main__":
     MAX_SPEED = 30.0

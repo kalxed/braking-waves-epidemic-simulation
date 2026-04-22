@@ -1,7 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.animation as animation
-from agent import Car
+from car import Car
 
 
 class TrafficSimulation:
